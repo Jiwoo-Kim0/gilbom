@@ -31,8 +31,8 @@ GPS_BAUD = 9600
 
 # Naver Cloud Maps. Only the client ID is sent to the browser (dynamic map);
 # the secret is for server-side REST calls (geocoding) and must never leave here.
-NAVER_MAP_CLIENT_ID = "***REMOVED***"
-NAVER_MAP_CLIENT_SECRET = "***REMOVED***"
+NAVER_MAP_CLIENT_ID = os.environ.get("NAVER_MAP_CLIENT_ID", "")
+NAVER_MAP_CLIENT_SECRET = os.environ.get("NAVER_MAP_CLIENT_SECRET", "")
 
 # Joystick
 JS_DEVICE = "/dev/input/js0"
